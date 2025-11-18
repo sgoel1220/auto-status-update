@@ -1,0 +1,10 @@
+{
+  "subscribed_feeds": [
+    {
+      "type": "RSS",
+      "name": "openai",
+      "rss": "https://status.openai.com/history.rss"
+    }
+  ],
+  "check_interval_seconds": 5
+}
